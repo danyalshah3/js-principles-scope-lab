@@ -28,7 +28,6 @@ jspm_packages/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # macOS system directory file
 .DS_Store
@@ -36,3 +35,4 @@ jspm_packages/
 # Package lockfiles
 package-lock.json
 yarn.lock
+config.bat
